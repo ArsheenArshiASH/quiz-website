@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 2px solid red; */
+} 
+body {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  background-color: rgb(147, 162, 216);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  min-height: 100vh;
+  overflow: hidden;
+  padding-inline: 1rem;
+  
+}
+.main-heading {
+  font-size: clamp(1.8rem, 4vw + 1rem, 3.2rem);
+  text-align: center;
+  color: white;
+  text-shadow: 2px 4px 6px rgb(67, 66, 158);
+}
+.img-container > img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.content{
+    text-align: center;
+}
+.main-heading > span {
+  display: inline-block;
+  opacity: 0;
+  animation: fall 650ms ease-in-out forwards;
+}
+
+.main-heading>span:nth-child(2){
+    animation-delay: 100ms;
+}
+.main-heading>span:nth-child(3){
+    animation-delay: 200ms;
+}
+.main-heading>span:nth-child(4){
+    animation-delay: 300ms;
+}
+.main-heading>span:nth-child(5){
+    animation-delay: 100ms;
+}
+.main-heading>span:nth-child(6){
+    animation-delay: 300ms;
+}
+.main-heading>span:nth-child(7){
+    animation-delay: 400ms;
+}
+.main-heading>span:nth-child(8){
+    animation-delay: 100ms;
+}
+.main-heading>span:nth-child(9){
+    animation-delay: 200ms;
+}
+.main-heading>span:nth-child(10){
+    animation-delay: 300ms;
+}
+
+
+@keyframes fall {
+ 0%{
+    translate: 0 -3em;
+    opacity: 0;
+ }
+ 50%{
+    opacity: 0.5;
+ }
+ 100%{
+    translate: 0 0;
+    opacity: 1;
+ }
+}
+.start, button{
+ text-decoration: none;
+ background-color: hsl(239, 53%, 43%);
+ color:white;
+ padding: 0.7em 1.5em;
+ display: inline-block;
+ margin-top: 1em;
+ font-size: 1.1rem;
+ border-radius: 0.25rem;
+ outline: 2px solid hsl(229, 38%, 92%);
+ outline-offset: 2px ;
+ transition: background-color 250ms ease-in-out , outline-offset 190ms ease-in-out , ;
+}
+#next{
+outline: 2px solid rgb(115, 115, 222);
+}
+.start:hover , button:hover{
+ background-color: hsl(239, 53%, 35%);
+ outline-offset: 4px;
+}
+/* index page ended */
+.quiz-container{
+ background-color: aliceblue;
+ width: 450px;
+ max-width: 90%;
+ padding: 1em;
+ border-radius: 15px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+.quiz-header , .quiz-header>h3{
+margin-block: 0.5rem;
+text-align: center;
+}
+.quiz-body{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+#question-element{
+  margin-bottom: 0.5rem;
+}
+#question-update-no , #tatal-questions ,#right , #percentage , #message{
+font-weight: 700;
+font-size: larger;
+}
+.message{
+  font-size: 25px;
+}
+ul{
+  list-style-type: none;
+  margin-top: 0.5rem;
+}
+li{
+  --light : 90%;
+  margin: 0.5em;
+  padding: 0.4em;
+  background-color: hsl(240, 80%,var(--light));
+  border-radius: 5px;
+  max-width: 100%;
+  transition: background-color 150ms ease-in-out;
+  text-align: left;
+
+}
+li:hover{
+  /* custom property */
+  --light : 85%;
+  background-color: hsl(239, 88%, var(--light));
+ 
+}
+input[type=radio]{
+  accent-color:rgb(57, 96, 57);
+}
+label{
+cursor: pointer;
+padding-inline: 0.5em;
+}
+/* result dive that is hidden initially */
+.result-container{
+  width: 380px;
+  box-shadow: -2px 4px 10px rgb(173, 174, 255) , 2px -4px 10px rgb(149, 151, 232);
+  background-color: rgb(150, 170, 232);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  /* flex-wrap: wrap; */
+  padding: 1em 1.2em;
+  text-align: center;
+}
+.result-heading{
+  font-size: 2rem;
+  color:white;
+  text-shadow: 2px 4px 6px hsl(232, 43%, 34%);
+
+}
+.result-img, #question-img{
+  max-width: 100%;
+  display: inline-block;
+}
+/* classes to be added or remove*/
+.hidden{
+  display: none;
+}
+.disable{
+  pointer-events: none;
+}
+li.correctAns {
+     --light: 58%;
+      background-color: hsl(122, 39%, var(--light));
+    }
+li.wrongAns {
+      --light: 58%;
+      background-color: hsl(4, 90%, var(--light));
+    }
+li.correctAns:hover , li.wrongAns:hover {
+   --light:50%
+}

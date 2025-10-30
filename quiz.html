@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz start</title>
+     <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <!--custom stylesheet  -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+      
+      <div class="quiz-header">
+        <h1 class="quiz-heading">Dragon Quiz</h1>
+        <h3 id="timeShown"></h3>
+        <p>Question no <span id="question-update-no">1</span> out of <span id="tatal-questions">5</span></p>  
+      </div>
+
+      <div class="quiz-body">
+         <h3 id="question-element">question ....</h3>
+         <img src="./assets/question-img.jpg" alt="" id="question-img" width="200px" height="130px">
+          <ul id="answer-ul">
+            <!-- <li> <input type="radio" name="options" id="option1"> <label for="option1">answer 1</label></li>
+            <li> <input type="radio" name="options" id="option2"> <label for="option2">answer 2</label></li>         
+            <li> <input type="radio" name="options" id="option3"> <label for="option3">answer 3</label></li>
+            <li> <input type="radio" name="options" id="option4"> <label for="option4">answer 4</label></li> -->
+          </ul>
+      </div>
+
+      <div class="quiz-footer">
+       <button class="hidden" id="next">Next</button>
+      </div>
+    </div>
+
+    <div class="result-container hidden">
+       <h2 class="result-heading">Dragon Quiz</h2>
+       <p>No of right answers <span id="right"></span></p>
+       <p id="percentage"></p>
+       <p class="message" id="message"></p>
+       <img src="./assets/azure.png" alt="" class="result-img" width="250px" height="300px" id = "result-img">
+       <button id="restartBtn">Restart</button>
+    </div>
+    
+    <!-- custom js -->
+    <script src="./index.js"></script>
+</body>
+</html>
